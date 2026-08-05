@@ -1,5 +1,5 @@
 #log_info("Script Starts!", action="start")
-message("[AEGIS Logging]Script Starts!")
+message("[AEGIS Logging]Script Starts! test by ruser1 8-5")
 
 print(paste0("/*** Current Project Location: ", renv::project()))
 print(paste0("/*** Library Paths: ",.libPaths()))
